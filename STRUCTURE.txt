@@ -1,0 +1,55 @@
+ApexPriceAI/
+│
+├── ml/                         # All Machine Learning related work
+│   ├── data/
+│   │   └── enriched_prediction_dataset.csv
+│   ├── notebooks/
+│   │   └── EDA_and_feature_engineering.ipynb
+│   ├── models/
+│   │   ├── price_model.pkl
+│   │   └── demand_model.pkl
+│   ├── training/
+│   │   ├── train_price_model.py
+│   │   ├── train_demand_model.py
+│   │   └── utils.py
+│   └── README.md
+│
+├── backend/                    # FastAPI Backend
+│   ├── main.py                 # Main app entry
+│   ├── database.py             # MySQL connection
+│   ├── models/
+│   │   ├── user.py
+│   │   ├── product.py
+│   │   └── __init__.py
+│   ├── routes/
+│   │   ├── auth.py
+│   │   ├── supplier.py
+│   │   └── customer.py
+│   ├── schemas/
+│   │   ├── user_schema.py
+│   │   ├── product_schema.py
+│   │   └── __init__.py
+│   ├── ml/
+│   │   ├── load_models.py
+│   │   └── predictor.py
+│   └── requirements.txt
+│
+├── frontend/                   # Stunning UI (HTML + CSS + JS)
+│   ├── index.html
+│   ├── login.html
+│   ├── register.html
+│   ├── dashboard_supplier.html
+│   ├── dashboard_customer.html
+│   ├── add_product.html
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   ├── auth.js
+│   │   ├── supplier.js
+│   │   ├── customer.js
+│   │   └── api.js
+│   └── assets/
+│       ├── logo.png
+│       └── illustrations/
+│
+└── README.md                   # Full project documentation
